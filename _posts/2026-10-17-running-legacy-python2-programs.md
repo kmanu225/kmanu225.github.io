@@ -7,6 +7,7 @@ topic: software-engineering
 guide_url: https://kmanu225.gitbook.io/cs/software-engineering/compatibility/legacy-python2
 tags:
   - software-engineering
+icon: history
 ---
 
 During an audit, the exploit I wanted to fire was written for Python 2, which modern systems no longer ship by default. Rewriting it wasn't the goal, so I just needed a working Python 2 runtime.

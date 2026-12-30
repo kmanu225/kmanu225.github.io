@@ -1,13 +1,15 @@
 ---
-title: 'Unix/Linux on Windows: Choosing the Right Environment'
-description: 'Through my experience, I have often needed a Linux environment on my Windows computer. In this series, I explore the different ways to run or develop Linux software on Windows.'
+title: "Unix/Linux on Windows: choosing the right environment"
+description: "Comparing the different ways to run or develop Linux software on Windows."
 lang: en
 topic: software-engineering
 date: 2026-09-14
 tags:
+  - software-engineering
   - linux
   - windows
   - development
+icon: windows
 ---
 Windows is the default desktop operating system in many companies. Yet modern software development is deeply tied to Linux: production servers, CI/CD pipelines, containers, and even everyday development tools often rely on Bash, GCC, Make, or POSIX APIs.
 

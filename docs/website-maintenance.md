@@ -6,15 +6,20 @@ The public site is English-only. Its primary positioning is applied cryptography
 
 - `_includes/home.html`: homepage narrative and selected work.
 - `_data/cv.json`: shared source for the HTML CV and downloadable PDF.
-- `_portfolio/`: case studies, ordered by `rank`. Set `portfolio_categories` to one or more IDs from `_data/portfolio_categories.yml`. A project appears in each assigned category; its content and URL remain unique. The OT/IoT audit overview belongs to both security audits and industrial systems.
-- `_data/portfolio_categories.yml`: the four portfolio headings, their order, anchor IDs and icons. The full homepage expertise cards link to these sections using native links with visible keyboard focus.
+- `_portfolio/`: case studies, ordered by `rank`. Set `portfolio_categories` to one or more IDs from `_data/portfolio_categories.yml`. A project appears in each assigned category; its content and URL remain unique.
+- `_data/portfolio_categories.yml`: the two categories (system security and software engineering) shared by projects and articles, with their order, anchor IDs and icons. Cryptography, PKI and IT/OT content belongs to system security. Articles use `topic` with one of these IDs; an article with any other value is not listed.
+- Project previews: `preview` (a 1120x630 WebP in `images/projects/`) with `preview_alt` and an optional `preview_position` (vertical crop of the page banner, such as `45%`), or `preview_steps` (icon and label pairs) when there is no public page to capture. Screenshots must not show member data or private screens.
+- The homepage lists the four most recent posts automatically. Write `description` as one short sentence: it is the summary in lists and at the top of the article.
 - `_posts/`: English article summaries. `guide_url` links to the original external guide without automatically redirecting the reader.
+- Article icons: set `icon` in the post front matter to a name from `_includes/icon.html`.
+- `_data/talks.yml`: talks and events shown on `/talks/`, sorted by `date`. Photos are WebP files in `images/talks/`, each with `alt` and `caption`; set `width` and `height` when they are not 1000x750. Crop out people who are not part of the story, and only name someone with their agreement.
 - `_data/navigation.yml`: primary navigation.
 - `assets/css/professional.css`: the active stylesheet, independent of the legacy theme styles.
-- `_includes/icon.html`: local SVG icons used by navigation, links and expertise cards. Keep icons decorative (`aria-hidden`) and retain visible link labels. Navigation icon names are set in `_data/navigation.yml`.
+- `_includes/icon.html`: local SVG icons used by navigation, links and portfolio headings. Keep icons decorative (`aria-hidden`) and retain visible link labels. Navigation icon names are set in `_data/navigation.yml`.
+- Spacing and type sizes use the `--space-*` and `--text-*` scales at the top of that stylesheet. In articles, a Markdown quote (`>`) is the standard callout; tables and code blocks are styled automatically.
 - `assets/js/professional.js`: progressive-enhancement navigation; no tracking or browser storage.
 
-The homepage uses a full portrait beside the introduction on desktop. At 780px and below, it sits beside the action buttons and social links. Preserve the image's natural proportions; do not restore a fixed-height crop. The four expertise cards include cryptography and PQC even when adapting the visual layout.
+The homepage uses a full portrait beside the introduction on desktop. At 780px and below, it sits beside the action buttons and social links. Preserve the image's natural proportions; do not restore a fixed-height crop. The expertise list is in `_includes/home.html`: each area links to one project or article that illustrates it. Keep cryptography and PQC in it.
 
 ## Build and preview
 

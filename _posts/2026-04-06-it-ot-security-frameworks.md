@@ -4,10 +4,12 @@ description: "An overview of cybersecurity references and how to use them when p
 date: 2026-04-06
 modified: 2026-08-31
 lang: en
-topic: industrial-systems
+topic: system-security
 guide_url: https://kmanu225.gitbook.io/cs/system-security/community/cybersecurity-frameworks
 tags:
+  - system-security
   - industrial-systems
+icon: factory
 ---
 
 Cybersecurity frameworks cover different areas: governance, risk analysis, organizational controls and technical safeguards. The guide below provides an overview of these references.

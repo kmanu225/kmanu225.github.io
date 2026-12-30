@@ -10,6 +10,9 @@ main:
     icon: book
     url: /blog-posts/
     collection: posts
+  - title: Talks
+    icon: mic
+    url: /talks/
   - title: CV
     icon: file
     url: /cv/

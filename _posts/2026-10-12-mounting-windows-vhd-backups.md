@@ -3,11 +3,12 @@ title: "Mounting Windows VHD backups"
 description: "Reading the contents of a .vhd backup image without restoring it."
 date: 2026-10-12
 lang: en
-topic: software-engineering
+topic: system-security
 guide_url: https://kmanu225.gitbook.io/cs/software-engineering/compatibility/vhd-backups
 tags:
-  - software-engineering
+  - system-security
   - windows
+icon: disk
 ---
 
 A `.vhd` backup image turned up during an engagement, and its contents were worth a look. A VHD is a virtual hard disk: a single file that holds a full disk image, including its partition table and file systems.

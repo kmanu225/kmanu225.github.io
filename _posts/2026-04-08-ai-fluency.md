@@ -5,7 +5,9 @@ lang: en
 topic: software-engineering
 date: 2026-04-08
 tags:
+  - software-engineering
   - ai
+icon: book
 ---
 
 I took Anthropic's AI Fluency course. These are my notes on its three modes of AI use and the 4D framework.

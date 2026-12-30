@@ -12,6 +12,9 @@ study_type: "Software project · Desktop engineering"
 rank: 4
 link: "https://github.com/kmanu225/DoctorPDF/releases"
 link_label: "View public releases on GitHub"
+preview: "/images/projects/doctorpdf.webp"
+preview_position: "30%"
+preview_alt: "Home screen of the DoctorPDF application, in French"
 ---
 
 DoctorPDF is a desktop application I developed for merging, compressing, watermarking, redacting and password-protecting PDFs. Document processing runs on the user's machine.

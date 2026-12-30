@@ -8,6 +8,7 @@ topic: system-security
 guide_url: https://kmanu225.gitbook.io/cs/system-security/breaches/ficoba-dgfip
 tags:
   - system-security
+icon: database
 ---
 
 The FICOBA data breach raises a simple but uncomfortable question: **if the government cannot adequately protect the sensitive data it collects, who is really protecting citizens?**

@@ -1,0 +1,62 @@
+# Talks and events, shown on /talks/ from the most recent to the oldest.
+- title: "MANIA colloquium: building an African path for AI"
+  date: 2026-11-21
+  place: "Paris"
+  role: "Co-organizer and moderator"
+  text: |
+    [Elit](https://www.elitasso.com/) held this colloquium through MANIA, its digital technology and AI initiative. I helped organize it and moderated the discussions.
+
+    A multidisciplinary panel of experts reviewed recent work on AI, including the World Bank's World Development Report 2026 and Stanford's AI Index 2026. The discussions focused on Africa and led to proposals for Côte d'Ivoire on AI governance and education.
+
+    The proposals fed into a white paper, which I contributed to as a member of the drafting committee. It was presented to Djibril Ouattara, Côte d'Ivoire's Minister of Digital Transition and Technological Innovation, on **5 December 2026**, at the aivancity campus in Villejuif.
+  photos:
+    - file: mania-colloquium-moderator.webp
+      alt: "Emmanuel Konan seated at a table, with a colloquium slide on the screen behind"
+      caption: "During the colloquium"
+    - file: mania-colloquium-participants.webp
+      width: 1200
+      height: 686
+      alt: "Group of colloquium participants standing in front of Elit banners"
+      caption: "Colloquium participants"
+    - file: mania-colloquium-white-paper.webp
+      width: 1152
+      height: 768
+      alt: "Group photo at aivancity, with the white paper held at the center"
+      caption: "White paper presentation, **5 December 2026**"
+- title: "African Engineers Day (AEN Day)"
+  date: 2026-11-07
+  place: "Paris"
+  role: "Co-organizer · Cybersecurity stand"
+  text: "African Engineers Day highlights African talent in engineering. I helped organize the event and ran a stand on cybersecurity with [Kader Bila](https://www.linkedin.com/in/ahmed-kader-b-45666a247/), a cybersecurity consultant. We introduced cybersecurity to a general audience, at an event that brought together more than 150 people."
+  link: https://aenassociation.org/aed2026
+  link_label: "View the event page"
+  photos:
+    - file: african-engineers-day-speaking.webp
+      alt: "Emmanuel Konan speaking into a microphone in front of an Orange Money banner"
+      caption: "Speaking at the event"
+    - file: african-engineers-day-with-kader-bila.webp
+      alt: "Emmanuel Konan listening to Kader Bila, who is holding a microphone"
+      caption: "With Kader Bila (right), cybersecurity consultant"
+    - file: african-engineers-day-stand.webp
+      alt: "Emmanuel Konan seated at a table with magazines and puzzle cubes"
+      caption: "At one of the event tables"
+- title: "Salon des Investisseurs de Paris (SADI 2026)"
+  date: 2026-04-11
+  place: "Paris"
+  role: "Panelist on cybersecurity"
+  text: |
+    This edition of the Paris investors' fair was about investing in Africa, with a focus on Côte d'Ivoire. I was invited through [Elit](https://www.elitasso.com/) to speak on a panel.
+
+    I explained to investors why cybersecurity matters in a project, and why it has to be considered at every stage to reduce digital risk. We also discussed sovereignty, notably with [Aboubacar Siddick Sylla](https://www.linkedin.com/in/aboubacar-siddick/), a consultant in strategy and economic warfare.
+  photos:
+    - file: sadi-2026-speaking.webp
+      alt: "Emmanuel Konan speaking into a microphone on the SADI 2026 panel"
+      caption: "Speaking on the panel"
+    - file: sadi-2026-panelist.webp
+      width: 750
+      height: 1000
+      alt: "Emmanuel Konan seated below a slide that reads Konan Emmanuel, cybersecurity expert, in French"
+      caption: "Introduced as a panelist"
+    - file: sadi-2026-with-aboubacar-siddick.webp
+      alt: "Aboubacar Siddick Sylla speaking into a microphone while Emmanuel Konan listens"
+      caption: "With Aboubacar Siddick Sylla (left), consultant in strategy and economic warfare"

@@ -2,14 +2,21 @@
 layout: archive
 permalink: /blog-posts/
 title: "Articles"
-kicker: "Blog"
+description: "Notes on system security and software engineering."
 lang: en
 ---
-<h2 class="section-label">Software Engineering</h2>
-<div class="article-list">{% for post in site.posts %}{% if post.topic == 'software-engineering' %}{% include article-row.html post=post %}{% endif %}{% endfor %}</div>
-<h2 class="section-label">Cryptography</h2>
-<div class="article-list">{% for post in site.posts %}{% if post.topic == 'cryptography' %}{% include article-row.html post=post %}{% endif %}{% endfor %}</div>
-<h2 class="section-label">System Security</h2>
-<div class="article-list">{% for post in site.posts %}{% if post.topic == 'system-security' %}{% include article-row.html post=post %}{% endif %}{% endfor %}</div>
-<h2 class="section-label">Industrial Systems</h2>
-<div class="article-list">{% for post in site.posts %}{% if post.topic == 'industrial-systems' %}{% include article-row.html post=post %}{% endif %}{% endfor %}</div>
+<nav class="portfolio-navigation" aria-label="Article categories">
+  {% for category in site.data.portfolio_categories %}
+  {% assign category_posts = site.posts | where: 'topic', category.id %}
+  {% if category_posts.size > 0 %}<a href="#{{ category.id }}">{% include icon.html name=category.icon %} {{ category.title | escape }} <span class="category-count">{{ category_posts.size }}</span></a>{% endif %}
+  {% endfor %}
+</nav>
+{% for category in site.data.portfolio_categories %}
+{% assign category_posts = site.posts | where: 'topic', category.id %}
+{% if category_posts.size > 0 %}
+<section class="portfolio-category" aria-labelledby="{{ category.id }}">
+  <h2 id="{{ category.id }}" class="section-label">{% include icon.html name=category.icon %} {{ category.title | escape }}</h2>
+  <div class="article-list">{% for post in category_posts %}{% include article-row.html post=post %}{% endfor %}</div>
+</section>
+{% endif %}
+{% endfor %}

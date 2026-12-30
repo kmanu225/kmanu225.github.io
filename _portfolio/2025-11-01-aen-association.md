@@ -9,6 +9,9 @@ rank: 7
 study_type: "Community project · Web delivery"
 date: 2025-11-01
 link: "https://aenassociation.org/"
+link_label: "Visit the website"
+preview: "/images/projects/aen-association.webp"
+preview_alt: "Homepage of the African Engineers Network website"
 ---
 
 I co-designed and built the African Engineers Network website with other members of the association, using Hostinger Website Builder.

@@ -4,10 +4,12 @@ description: "An introduction to AES and the mode, key and nonce choices involve
 date: 2025-03-15
 modified: 2026-08-31
 lang: en
-topic: cryptography
+topic: system-security
 guide_url: https://kmanu225.gitbook.io/cs/cryptography/symmetric/aes-rijndael
 tags:
+  - system-security
   - cryptography
+icon: grid
 ---
 
 AES is a symmetric block cipher. Using it in a system also requires a mode of operation, key management and correct implementation.

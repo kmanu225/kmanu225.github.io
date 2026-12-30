@@ -1,26 +1,27 @@
 ---
 layout: archive
 title: "Projects & contributions"
-kicker: "Portfolio"
 permalink: /portfolio/
-description: "System security, industrial systems, cryptography and software engineering."
+description: "Projects in system security and software engineering."
 lang: en
 ---
 {% assign studies = site.portfolio | sort: 'rank' %}
 <nav class="portfolio-navigation" aria-label="Project categories">
   {% for category in site.data.portfolio_categories %}
-  <a href="#{{ category.id }}">{% include icon.html name=category.icon %} {{ category.title | escape }}</a>
+  {% assign category_studies = studies | where_exp: 'study', 'study.portfolio_categories contains category.id' %}
+  {% if category_studies.size > 0 %}<a href="#{{ category.id }}">{% include icon.html name=category.icon %} {{ category.title | escape }}</a>{% endif %}
   {% endfor %}
 </nav>
 {% for category in site.data.portfolio_categories %}
+{% assign category_studies = studies | where_exp: 'study', 'study.portfolio_categories contains category.id' %}
+{% if category_studies.size > 0 %}
 <section class="portfolio-category" aria-labelledby="{{ category.id }}">
   <h2 id="{{ category.id }}" class="section-label">{% include icon.html name=category.icon %} {{ category.title | escape }}</h2>
   <div class="case-grid">
-    {% for study in studies %}
-      {% if study.portfolio_categories contains category.id %}
-        {% include case-card.html study=study %}
-      {% endif %}
+    {% for study in category_studies %}
+      {% include case-card.html study=study %}
     {% endfor %}
   </div>
 </section>
+{% endif %}
 {% endfor %}

@@ -4,10 +4,12 @@ description: "Certificate issuance, trust anchors, renewal and recovery in a pub
 date: 2025-06-09
 modified: 2026-08-31
 lang: en
-topic: cryptography
+topic: system-security
 guide_url: https://kmanu225.gitbook.io/cs/cryptography/cryptosystem/pki/pki-foundations
 tags:
+  - system-security
   - cryptography
+icon: hierarchy
 ---
 
 A public key infrastructure organizes certificate issuance and validation. Certification authorities issue certificates; applications use configured trust anchors to decide which issuers to accept.

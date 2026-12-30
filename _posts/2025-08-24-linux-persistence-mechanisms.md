@@ -8,6 +8,7 @@ topic: system-security
 guide_url: https://kmanu225.gitbook.io/cs/cheat-sheet/system/linux/attacking-linux/persistence-mechanisms
 tags:
   - system-security
+icon: terminal
 ---
 
 Persistence mechanisms let an attacker regain execution or access after a compromise. My note was prompted by [John Hammond’s Black Hat USA 2025 material](https://www.youtube.com/watch?v=whhOYRWd_rs) and covers prevention, detection and removal.

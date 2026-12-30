@@ -7,6 +7,7 @@ topic: software-engineering
 guide_url: https://kmanu225.gitbook.io/cs/software-engineering/compilation/fundamentals
 tags:
   - software-engineering
+icon: package
 ---
 
 An old exploit I wanted to fire against a target wouldn't run: its C library was too old (an early GLIBC) to satisfy the binary's dynamic dependencies. Building the exploit statically was the simplest fix, since the binary then carries everything it needs at runtime.

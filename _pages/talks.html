@@ -1,0 +1,19 @@
+---
+layout: archive
+title: "Talks & events"
+permalink: /talks/
+description: "Events I help organize, moderate or speak at, on cybersecurity and AI."
+lang: en
+---
+{% assign talks = site.data.talks | sort: 'date' | reverse %}
+{% for talk in talks %}
+<article class="talk">
+  <h2>{{ talk.title | escape }}</h2>
+  <p class="meta"><time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%-d %B %Y' }}</time> · {{ talk.place | escape }} · {{ talk.role | escape }}</p>
+  <div class="talk-text">{{ talk.text | markdownify }}</div>
+  {% if talk.link %}<a class="text-link" href="{{ talk.link }}">{{ talk.link_label | default: 'View the event' }} {% include icon.html name="arrow-up-right" %}</a>{% endif %}
+  {% if talk.photos %}<div class="talk-photos">
+    {% for photo in talk.photos %}{% assign w = photo.width | default: 1000 %}{% assign h = photo.height | default: 750 %}<figure style="--ratio:{{ w | times: 1.0 | divided_by: h | round: 3 }}"><img src="{{ '/images/talks/' | append: photo.file | relative_url }}" width="{{ w }}" height="{{ h }}" alt="{{ photo.alt | escape }}"{% unless forloop.parentloop.first %} loading="lazy"{% endunless %}><figcaption>{{ photo.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption></figure>{% endfor %}
+  </div>{% endif %}
+</article>
+{% endfor %}

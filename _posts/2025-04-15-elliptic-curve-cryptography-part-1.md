@@ -4,10 +4,12 @@ description: "An introduction to elliptic curves and the distinction between mat
 date: 2025-04-15
 modified: 2026-08-31
 lang: en
-topic: cryptography
+topic: system-security
 guide_url: https://kmanu225.gitbook.io/cs/cryptography/asymmetric/ecc/part-1-what-are-elliptic-curves
 tags:
+  - system-security
   - cryptography
+icon: curve
 ---
 
 This first part of my elliptic-curve series introduces the mathematical objects and geometric intuition. The second part moves to finite fields.

@@ -1,7 +1,7 @@
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <p class="eyebrow">Cybersecurity consultant · France</p>
     <h1 id="hero-title"><span>Emmanuel</span> <span>Konan</span></h1>
+    <p class="hero-role">Cybersecurity consultant, France</p>
     <p class="lead">I work on security audits and industrial systems. Here I share my projects and notes on cybersecurity and software engineering.</p>
     <div class="actions">
       <a class="button button-primary" href="{{ '/blog-posts/' | relative_url }}">Read the articles {% include icon.html name="arrow-up-right" %}</a>
@@ -17,21 +17,19 @@
     <img class="profile-photo" src="{{ '/images/profile.webp' | relative_url }}" width="500" height="749" alt="Emmanuel Konan" fetchpriority="high">
   </div>
 </section>
-<section id="expertise" class="home-section expertise-section" aria-labelledby="expertise-title">
-  <h2 id="expertise-title" class="visually-hidden">What I work on</h2>
-  <div class="expertise-grid">
-    <a class="expertise-card" href="{{ '/portfolio/#system-security' | relative_url }}" aria-labelledby="expertise-system-security"><span class="expertise-icon">{% include icon.html name="shield" %}</span><h3 id="expertise-system-security">System Security</h3><p>Architecture, configuration and source-code reviews. EBIOS-RM risk analysis and ISO 27001 internal audits.</p></a>
-    <a class="expertise-card" href="{{ '/portfolio/#industrial-systems' | relative_url }}" aria-labelledby="expertise-industrial-systems"><span class="expertise-icon">{% include icon.html name="factory" %}</span><h3 id="expertise-industrial-systems">Industrial Systems</h3><p>Security specifications, qualification and audits of industrial and embedded equipment.</p></a>
-    <a class="expertise-card" href="{{ '/portfolio/#cryptography' | relative_url }}" aria-labelledby="expertise-cryptography"><span class="expertise-icon">{% include icon.html name="key" %}</span><h3 id="expertise-cryptography">Cryptography</h3><p>Authentication, PKI and key management. PQC integration with limited compute and storage resources.</p></a>
-    <a class="expertise-card" href="{{ '/portfolio/#software-engineering' | relative_url }}" aria-labelledby="expertise-software-engineering"><span class="expertise-icon">{% include icon.html name="code" %}</span><h3 id="expertise-software-engineering">Software Engineering</h3><p>Software projects, automation and technical notes on cybersecurity and engineering.</p></a>
+<section class="home-section" aria-labelledby="writing-title">
+  <div class="section-heading"><h2 id="writing-title">Recent articles</h2><a class="text-link" href="{{ '/blog-posts/' | relative_url }}">All articles {% include icon.html name="arrow-right" %}</a></div>
+  <div class="article-list">{% for post in site.posts limit: 4 %}{% include article-row.html post=post %}{% endfor %}</div>
+</section>
+<section id="expertise" class="home-section" aria-labelledby="expertise-title">
+  <div class="section-heading"><h2 id="expertise-title">What I work on</h2><a class="text-link" href="{{ '/portfolio/' | relative_url }}">All projects {% include icon.html name="arrow-right" %}</a></div>
+  <div class="expertise-list">
+    <div class="expertise-row"><h3>{% include icon.html name="shield" %} System Security</h3><p>Security audits, EBIOS-RM risk analysis and ISO 27001 internal audits, including for industrial and embedded equipment. Cryptography: authentication, PKI, key management and PQC integration on constrained devices.</p><a class="text-link expertise-proof" href="{% link _portfolio/2026-06-22-eap-psk-256.md %}"><img src="{{ '/images/projects/eap-psk-256.webp' | relative_url }}" width="1120" height="630" alt="" loading="lazy"><span>EAP-PSK-256 draft {% include icon.html name="arrow-right" %}</span></a></div>
+    <div class="expertise-row"><h3>{% include icon.html name="code" %} Software Engineering</h3><p>Software projects, automation and technical notes on cybersecurity and engineering.</p><a class="text-link expertise-proof" href="{% link _portfolio/2026-12-30-rbp-ci-directory.md %}"><img src="{{ '/images/projects/rbp-ci-directory.webp' | relative_url }}" width="1120" height="630" alt="" loading="lazy"><span>RBP-CI Directory {% include icon.html name="arrow-right" %}</span></a></div>
   </div>
 </section>
-<section class="home-section" aria-labelledby="writing-title">
-  <div class="section-heading"><h2 id="writing-title">Articles</h2><a class="text-link" href="{{ '/blog-posts/' | relative_url }}">All articles {% include icon.html name="arrow-right" %}</a></div>
-  <div class="article-list">{% assign selected_posts = site.posts | where: 'featured', true | sort: 'rank' %}{% for post in selected_posts %}{% include article-row.html post=post %}{% endfor %}</div>
-</section>
-<section class="home-section about-grid" aria-labelledby="about-title">
-  <div><h2 id="about-title">About me</h2></div>
-  <div><p>Originally from Côte d’Ivoire, I graduated from CentraleSupélec in 2024 after studying mathematics, physics and engineering sciences in preparatory classes.</p><p>I also volunteer with various organizations, where I help scope lots of projects.</p><a class="text-link" href="{{ '/cv/' | relative_url }}">View my CV {% include icon.html name="arrow-right" %}</a></div>
+<section class="home-section about" aria-labelledby="about-title">
+  <h2 id="about-title">About me</h2>
+  <p>Originally from Côte d’Ivoire, I graduated from CentraleSupélec in 2024 after studying mathematics, physics and engineering sciences in preparatory classes.</p><p>I also volunteer with <a href="https://www.elitasso.com/">Elit Club</a>, the <a href="{% link _portfolio/2025-11-01-aen-association.md %}">African Engineers Network (AEN)</a> and <a href="{% link _portfolio/2026-12-30-rbp-ci-directory.md %}">RBP-CI</a>, where I help scope projects.</p><a class="text-link" href="{{ '/cv/' | relative_url }}">View my CV {% include icon.html name="arrow-right" %}</a>
 </section>
 <section id="contact" class="contact-panel" aria-labelledby="contact-title"><div><h2 id="contact-title">Contact</h2><p>You can email me about an article, a project or a work opportunity.</p></div><a class="button button-primary" href="mailto:{{ site.author.email }}">{% include icon.html name="mail" %} Email me</a></section>

@@ -1,15 +1,18 @@
 ---
 layout: default
 ---
-<article class="document">
+<article class="document{% if page.collection == 'posts' or page.collection == 'portfolio' %} document-reading{% endif %}{% if page.collection == 'portfolio' %} document-project{% endif %}">
   <header class="document-header">
-    <p class="eyebrow">{{ page.kicker | default: 'Emmanuel Konan' }}</p>
-    <h1>{{ page.title }}</h1>
-    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+    {% if page.collection == 'portfolio' %}{% include project-preview.html study=page alt=page.preview_alt position=page.preview_position %}
+    <div class="project-intro">{% endif %}
+    <h1>{% if page.link %}<a href="{{ page.link }}">{% assign title_words = page.title | split: ' ' %}{% for word in title_words %}{% if forloop.last %}<span class="title-end">{{ word }}{% include icon.html name="arrow-up-right" %}</span>{% else %}{{ word }} {% endif %}{% endfor %}</a>{% else %}{{ page.title }}{% endif %}</h1>
+    {% if page.collection == 'posts' and page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
     {% if page.collection == 'posts' %}
-    <p class="meta"><span>Emmanuel Konan</span> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d.%m.%Y' }}</time> · {% assign words = content | number_of_words %}{{ words | divided_by: 200 | plus: 1 }} min read</p>
+    {% assign words = content | number_of_words %}{% assign topic = site.data.portfolio_categories | where: 'id', page.topic | first %}
+    <p class="meta">{% if topic %}<a href="{{ '/blog-posts/' | relative_url }}#{{ topic.id }}">{{ topic.title }}</a> · {% endif %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %b %Y' }}</time>{% if page.modified %} · Updated <time datetime="{{ page.modified | date_to_xmlschema }}">{{ page.modified | date: '%d %b %Y' }}</time>{% endif %} · {{ words | divided_by: 200 | plus: 1 }} min read</p>
     {% endif %}
     {% if page.study_type %}<p class="meta">{{ page.study_type }}</p>{% endif %}
+    {% if page.collection == 'portfolio' %}</div>{% endif %}
   </header>
   <div class="prose">{{ content }}</div>
   {% if page.guide_url %}
@@ -18,7 +21,7 @@ layout: default
     <a class="button button-primary" href="{{ page.guide_url }}">Read the guide on GitBook {% include icon.html name="arrow-up-right" %}</a>
   </aside>
   {% endif %}
-  {% if page.link %}<p class="external-resource"><a class="button button-secondary" href="{{ page.link }}">{{ page.link_label | default: 'View the project' }} {% include icon.html name="arrow-up-right" %}</a></p>{% endif %}
+  {% if page.link %}<p class="external-resource"><a class="button button-primary" href="{{ page.link }}">{{ page.link_label | default: 'View the project' }} {% include icon.html name="arrow-up-right" %}</a></p>{% endif %}
   {% if page.collection == 'posts' or page.collection == 'portfolio' %}
   <nav class="document-end" aria-label="More pages">
     <a href="{% if page.collection == 'posts' %}{{ '/blog-posts/' | relative_url }}{% else %}{{ '/portfolio/' | relative_url }}{% endif %}">{% include icon.html name="arrow-left" %} {% if page.collection == 'posts' %}Articles{% else %}Projects{% endif %}</a>

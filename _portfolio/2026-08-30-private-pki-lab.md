@@ -7,12 +7,14 @@ collection: portfolio
 date: 2026-08-30
 lang: en
 portfolio_categories:
-  - cryptography
+  - system-security
 study_type: "Personal lab · PKI engineering"
 featured: true
 rank: 2
 link: "https://kmanu225.gitbook.io/cs/cryptography/cryptosystem/pki/step-ca"
 link_label: "Read the PKI guide on GitBook"
+preview: "/images/projects/private-pki-lab.webp"
+preview_alt: "Private PKI guide on GitBook"
 ---
 
 I wrote a guide to setting up a private certificate authority with Step-CA and connecting it to a client service. It uses separate Debian-based CA and client environments.
