@@ -2,7 +2,7 @@
 {% assign seo_title = page.seo_title | default: page.title | append: ' | Emmanuel Konan' %}
 {% assign seo_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
 {% assign canonical = page.url | replace: 'index.html', '' | absolute_url %}
-{% assign social_image = page.social_image | default: '/images/social-card-photo.jpg' | absolute_url %}
+{% assign social_image = page.social_image | default: '/images/social-card-portrait.jpg' | absolute_url %}
 <title>{{ seo_title | escape }}</title>
 <meta name="description" content="{{ seo_description | escape }}">
 <link rel="canonical" href="{{ canonical }}">
