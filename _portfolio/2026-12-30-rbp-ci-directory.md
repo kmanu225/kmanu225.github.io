@@ -34,7 +34,7 @@ My contribution focused on three key areas:
 
 - **Project leadership:** coordinating contributors, defining priorities and overseeing delivery.
 - **Software engineering:** contributing to the development of a maintainable full-stack web application.
-- **Security and deployment:** helping integrate data protection, application security and operational reliability throughout the project lifecycle.
+- **Security and deployment:** integrating data protection, application security and operational reliability throughout the project lifecycle.
 
 ## Project leadership and delivery
 
@@ -47,7 +47,7 @@ My responsibilities included:
 - Translating member needs into product priorities and a clearly defined functional scope.
 - Coordinating work across different areas of expertise.
 - Maintaining visibility over project progress, risks, priorities and decisions.
-- Organizing member testing and incorporating feedback into development priorities.
+- Organizing member testing with [Mohamed Ali Kéita](https://www.linkedin.com/in/ma-keita/) and incorporating feedback into development priorities.
 - Preparing a progressive rollout with validation checks at each stage.
 
 The resulting product focused on four essential member journeys: registration, profile completion, member discovery and networking.
