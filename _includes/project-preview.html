@@ -1,7 +1,7 @@
 {%- comment -%}Shows a screenshot (preview) or a short icon diagram (preview_steps) for a project. alt is only passed on the project page; on cards the image repeats the title.{%- endcomment -%}
 {%- assign item = include.study -%}
 {%- if item.preview -%}
-<div class="project-preview"><img src="{{ item.preview | relative_url }}" width="1120" height="630" alt="{{ include.alt | escape }}"{% if include.position %} style="object-position:50% {{ include.position }}"{% endif %}{% if include.lazy %} loading="lazy"{% endif %}></div>
+<div class="project-preview{% if item.preview_background %} project-logo" style="background:{{ item.preview_background }}{% endif %}"><img src="{{ item.preview | relative_url }}" width="1120" height="630" alt="{{ include.alt | escape }}"{% if include.position %} style="object-position:50% {{ include.position }}"{% endif %}{% if include.lazy %} loading="lazy"{% endif %}></div>
 {%- elsif item.preview_steps -%}
 <div class="project-preview project-steps">{% for step in item.preview_steps %}<span class="project-step">{% include icon.html name=step.icon %}<span>{{ step.label | escape }}</span></span>{% unless forloop.last %}{% include icon.html name="arrow-right" class="step-arrow" %}{% endunless %}{% endfor %}</div>
 {%- endif -%}

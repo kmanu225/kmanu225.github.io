@@ -4,7 +4,8 @@
   <div class="case-body">
   <p class="case-type">{{ study.study_type | default: 'Engineering project' }}</p>
   <h3><a href="{{ study.url | relative_url }}">{{ study.card_title | default: study.title }}</a></h3>
-  <p>{{ study.excerpt | strip_html }}</p>
+  {% if study.projects %}<ul class="case-projects">{% for project in study.projects %}<li><strong>{{ project.title | escape }}</strong>{{ project.text | escape }}</li>{% endfor %}</ul>
+  {% else %}<p>{{ study.excerpt | strip_html }}</p>{% endif %}
   {% if study.link %}<a class="text-link case-link" href="{{ study.link }}">{{ study.link_label | default: 'View the project' }}<span class="visually-hidden">: {{ study.card_title | default: study.title }}</span> {% include icon.html name="arrow-up-right" %}</a>{% endif %}
   </div>
 </article>

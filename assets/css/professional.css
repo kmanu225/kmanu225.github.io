@@ -484,6 +484,10 @@ li {
   object-fit:cover;
   object-position:top
 }
+.project-logo img,.case-card .project-preview.project-logo img {
+  object-fit:contain;
+  object-position:center
+}
 .project-steps {
   display:flex;
   align-items:center;
@@ -580,6 +584,21 @@ li {
   -webkit-line-clamp:2;
   line-clamp:2;
   overflow:hidden
+}
+.case-projects {
+  margin:0 0 var(--space-3);
+  padding:0;
+  list-style:none;
+  font-size:var(--text-sm);
+  line-height:1.5;
+  color:var(--muted)
+}
+.case-projects li+li {
+  margin-top:var(--space-2)
+}
+.case-projects strong {
+  display:block;
+  color:var(--ink)
 }
 .case-body {
   display:flex;
