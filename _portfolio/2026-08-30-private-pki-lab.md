@@ -9,6 +9,7 @@ lang: en
 portfolio_categories:
   - system-security
 study_type: "Personal lab · PKI engineering"
+years: "2026"
 featured: true
 rank: 2
 link: "https://kmanu225.gitbook.io/cs/system-security/cryptography/cryptosystem/pki/step-ca"

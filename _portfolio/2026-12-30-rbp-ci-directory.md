@@ -9,6 +9,7 @@ lang: en
 portfolio_categories:
   - software-engineering
 study_type: "Community project · Software engineering"
+years: "2026"
 rank: 3
 link: "https://alumni.rbp-ci.org/a-propos"
 link_label: "Meet the project team"

@@ -11,7 +11,7 @@ layout: default
     {% assign words = content | number_of_words %}{% assign topic = site.data.portfolio_categories | where: 'id', page.topic | first %}
     <p class="meta">{% if topic %}<a href="{{ '/blog-posts/' | relative_url }}#{{ topic.id }}">{{ topic.title }}</a> · {% endif %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %b %Y' }}</time>{% if page.modified %} · Updated <time datetime="{{ page.modified | date_to_xmlschema }}">{{ page.modified | date: '%d %b %Y' }}</time>{% endif %} · {{ words | divided_by: 200 | plus: 1 }} min read</p>
     {% endif %}
-    {% if page.study_type %}<p class="meta">{{ page.study_type }}</p>{% endif %}
+    {% if page.study_type %}<p class="meta">{{ page.study_type }}{% if page.years %} · <span class="project-years">{{ page.years }}</span>{% endif %}</p>{% endif %}
     {% if page.collection == 'portfolio' %}</div>{% endif %}
   </header>
   <div class="prose">{{ content }}</div>

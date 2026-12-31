@@ -5,8 +5,9 @@ collection: portfolio
 lang: en
 portfolio_categories:
   - software-engineering
-rank: 7
+rank: 5
 study_type: "Community projects · Web and automation"
+years: "2025–2026"
 date: 2025-11-01
 link: "https://aenassociation.org/"
 link_label: "Visit the website"

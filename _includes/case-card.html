@@ -2,7 +2,7 @@
 <article class="case-card{% if study.featured %} primary-case{% endif %}">
   {% include project-preview.html study=study lazy=true %}
   <div class="case-body">
-  <p class="case-type">{{ study.study_type | default: 'Engineering project' }}</p>
+  <p class="case-type">{{ study.study_type | default: 'Engineering project' }}{% if study.years %} · <span class="project-years">{{ study.years }}</span>{% endif %}</p>
   <h3><a href="{{ study.url | relative_url }}">{{ study.card_title | default: study.title }}</a></h3>
   {% if study.projects %}<ul class="case-projects">{% for project in study.projects %}<li><strong>{{ project.title | escape }}</strong>{{ project.text | escape }}</li>{% endfor %}</ul>
   {% else %}<p>{{ study.excerpt | strip_html }}</p>{% endif %}

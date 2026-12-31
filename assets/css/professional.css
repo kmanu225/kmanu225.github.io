@@ -777,7 +777,7 @@ li {
 .document-header h1 a:hover {
   color:var(--accent-dark)
 }
-.title-end {
+.title-end,.project-years {
   white-space:nowrap
 }
 .document-header h1 .icon {

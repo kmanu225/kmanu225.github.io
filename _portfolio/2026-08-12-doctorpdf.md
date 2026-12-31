@@ -9,7 +9,8 @@ lang: en
 portfolio_categories:
   - software-engineering
 study_type: "Software project · Desktop engineering"
-rank: 4
+years: "2026"
+rank: 7
 link: "https://github.com/kmanu225/DoctorPDF/releases"
 link_label: "View public releases on GitHub"
 preview: "/images/projects/doctorpdf.webp"
