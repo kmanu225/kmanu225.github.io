@@ -35,3 +35,8 @@
   });
   mobile.addEventListener('change', close);
 })();
+// The footer year is written at build time; move it forward when a new year starts before the next build.
+(() => {
+  const year = document.querySelector('.footer-year');
+  if (year) year.textContent = Math.max(Number(year.textContent), new Date().getFullYear());
+})();

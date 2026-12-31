@@ -13,8 +13,8 @@ rank: 3
 link: "https://alumni.rbp-ci.org/a-propos"
 link_label: "Meet the project team"
 preview: "/images/projects/rbp-ci-directory.webp"
-preview_position: "45%"
-preview_alt: "Public homepage of the RBP-CI alumni directory, in French"
+preview_position: "65%"
+preview_alt: "Public homepage of the RBP-CI alumni directory, in French, with photos of network events"
 ---
 
 ## Project overview
