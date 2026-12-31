@@ -11,7 +11,7 @@ portfolio_categories:
 study_type: "Personal lab · PKI engineering"
 featured: true
 rank: 2
-link: "https://kmanu225.gitbook.io/cs/cryptography/cryptosystem/pki/step-ca"
+link: "https://kmanu225.gitbook.io/cs/system-security/cryptography/cryptosystem/pki/step-ca"
 link_label: "Read the PKI guide on GitBook"
 preview: "/images/projects/private-pki-lab.webp"
 preview_alt: "Private PKI guide on GitBook"

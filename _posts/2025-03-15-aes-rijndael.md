@@ -5,7 +5,7 @@ date: 2025-03-15
 modified: 2026-08-31
 lang: en
 topic: system-security
-guide_url: https://kmanu225.gitbook.io/cs/cryptography/symmetric/aes-rijndael
+guide_url: https://kmanu225.gitbook.io/cs/system-security/cryptography/symmetric/aes-rijndael
 tags:
   - system-security
   - cryptography

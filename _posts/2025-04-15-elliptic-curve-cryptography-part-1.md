@@ -5,7 +5,7 @@ date: 2025-04-15
 modified: 2026-08-31
 lang: en
 topic: system-security
-guide_url: https://kmanu225.gitbook.io/cs/cryptography/asymmetric/ecc/part-1-what-are-elliptic-curves
+guide_url: https://kmanu225.gitbook.io/cs/system-security/cryptography/asymmetric/ecc/part-1-what-are-elliptic-curves
 tags:
   - system-security
   - cryptography

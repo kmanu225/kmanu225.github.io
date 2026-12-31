@@ -5,7 +5,7 @@ date: 2025-06-22
 modified: 2026-08-31
 lang: en
 topic: system-security
-guide_url: https://kmanu225.gitbook.io/cs/cryptography/cryptosystem/pki/pki-hsm
+guide_url: https://kmanu225.gitbook.io/cs/system-security/cryptography/cryptosystem/pki/pki-hsm
 featured: true
 rank: 2
 tags:

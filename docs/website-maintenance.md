@@ -70,7 +70,7 @@ Keep specific limitations where readers need them: draft status, coauthorship, l
 - Keep the distinction between an individual Internet-Draft and an approved standard. Check the IETF record when updating its status.
 - The OT/IoT page is a non-confidential methodology overview, not a fabricated client case study.
 - The PKI page is a learning lab, not evidence of production HSM deployment.
-- External GitBook content remains separately maintained; the FICOBA source is in French, while the site summary is English.
+- External GitBook content remains separately maintained.
 - Ask a recruiter and a technical consultant to review the site before a major public launch.
 
 ## Publication

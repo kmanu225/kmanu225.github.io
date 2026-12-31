@@ -5,7 +5,7 @@ layout: default
   <header class="document-header">
     {% if page.collection == 'portfolio' %}{% include project-preview.html study=page alt=page.preview_alt position=page.preview_position %}
     <div class="project-intro">{% endif %}
-    <h1>{% if page.link %}<a href="{{ page.link }}">{% assign title_words = page.title | split: ' ' %}{% for word in title_words %}{% if forloop.last %}<span class="title-end">{{ word }}{% include icon.html name="arrow-up-right" %}</span>{% else %}{{ word }} {% endif %}{% endfor %}</a>{% else %}{{ page.title }}{% endif %}</h1>
+    {% assign title_url = page.link | default: page.guide_url %}<h1>{% if title_url %}<a href="{{ title_url }}">{% assign title_words = page.title | split: ' ' %}{% for word in title_words %}{% if forloop.last %}<span class="title-end">{{ word }}{% include icon.html name="arrow-up-right" %}</span>{% else %}{{ word }} {% endif %}{% endfor %}</a>{% else %}{{ page.title }}{% endif %}</h1>
     {% if page.collection == 'posts' and page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
     {% if page.collection == 'posts' %}
     {% assign words = content | number_of_words %}{% assign topic = site.data.portfolio_categories | where: 'id', page.topic | first %}

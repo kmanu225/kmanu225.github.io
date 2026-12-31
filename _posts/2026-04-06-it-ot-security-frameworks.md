@@ -5,7 +5,7 @@ date: 2026-04-06
 modified: 2026-08-31
 lang: en
 topic: system-security
-guide_url: https://kmanu225.gitbook.io/cs/system-security/community/cybersecurity-frameworks
+guide_url: https://kmanu225.gitbook.io/cs/system-security/insights/cybersecurity-frameworks
 tags:
   - system-security
   - industrial-systems

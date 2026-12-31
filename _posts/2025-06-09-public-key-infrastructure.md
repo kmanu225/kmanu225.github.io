@@ -5,7 +5,7 @@ date: 2025-06-09
 modified: 2026-08-31
 lang: en
 topic: system-security
-guide_url: https://kmanu225.gitbook.io/cs/cryptography/cryptosystem/pki/pki-foundations
+guide_url: https://kmanu225.gitbook.io/cs/system-security/cryptography/cryptosystem/pki/pki-foundations
 tags:
   - system-security
   - cryptography

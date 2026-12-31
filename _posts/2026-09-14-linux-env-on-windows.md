@@ -3,6 +3,7 @@ title: "Unix/Linux on Windows: choosing the right environment"
 description: "Comparing the different ways to run or develop Linux software on Windows."
 lang: en
 topic: software-engineering
+guide_url: https://kmanu225.gitbook.io/cs/software-engineering/compatibility/linux-on-windows
 date: 2026-09-14
 tags:
   - software-engineering
